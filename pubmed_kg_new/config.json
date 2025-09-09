@@ -1,0 +1,36 @@
+{
+  "_comment": "Configuration for pubmed_processor_single_file.py",
+  "neo4j": {
+    "uri": "bolt://localhost:7687",
+    "username": "neo4j",
+    "password": "",
+    "comment": "For security, set your Neo4j password as an environment variable: export NEO4J_PASSWORD='your_password'",
+    "database": "pubmedkg",
+    "_required_for_single_file": "All neo4j settings are required for database connection"
+  },
+  "embedding": {
+    "model_name": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext",
+    "max_seq_length": 512,
+    "vector_dimension": 768,
+    "_required_for_single_file": "Required when processing.mode is 'both' for embedding generation"
+  },
+  "pubmed": {
+    "input_directory": "/Users/gopinathbalu/Workspace/Office/agentic_ai_innovations/pubmed_baseline2025",
+    "_required_for_single_file": "Required - directory containing PubMed XML files to process"
+  },
+  "processing": {
+    "progress_file": "logs/progress.mmap",
+    "log_file": "logs/pubmed_processing.log",
+    "stats_file": "logs/pubmed_stats.json",
+    "log_level": "INFO",
+    "create_schema": true,
+    "mode": "parse",
+    "neo4j_batch_size": 50,
+    "cpu_count": 12,
+    "_required_for_single_file": "Required fields: progress_file, create_schema, mode, neo4j_batch_size, cpu_count(optional)",
+    "config_description": {
+      "mode": "Operation mode: 'parse' to only parse and store data, 'embeddings' to only generate embeddings, 'both' to do both steps",
+      "cpu_count": "Optional: Number of CPU cores to use for parallel processing within files"
+    }
+  }
+}

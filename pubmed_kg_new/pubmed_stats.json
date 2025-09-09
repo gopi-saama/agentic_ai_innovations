@@ -1,0 +1,78 @@
+{
+  "total_files": 1274,
+  "total_articles": 38201553,
+  "fields": {
+    "pmid": {
+      "valid": 38201553,
+      "invalid": 0
+    },
+    "abstract": {
+      "valid": 26748659,
+      "invalid": 11452894
+    },
+    "authors": {
+      "valid": 37443714,
+      "invalid": 757839
+    },
+    "chemical_list": {
+      "valid": 17034526,
+      "invalid": 21167027
+    },
+    "country": {
+      "valid": 38201202,
+      "invalid": 351
+    },
+    "doi": {
+      "valid": 28344390,
+      "invalid": 9857163
+    },
+    "grant_ids": {
+      "valid": 4931569,
+      "invalid": 33269984
+    },
+    "journal_info": {
+      "valid": 38201553,
+      "invalid": 0
+    },
+    "keywords": {
+      "valid": 11588691,
+      "invalid": 26612862
+    },
+    "languages": {
+      "valid": 38201553,
+      "invalid": 0
+    },
+    "medline_ta": {
+      "valid": 38201503,
+      "invalid": 50
+    },
+    "mesh_terms": {
+      "valid": 32025822,
+      "invalid": 6175731
+    },
+    "nlm_unique_id": {
+      "valid": 38201553,
+      "invalid": 0
+    },
+    "pages": {
+      "valid": 36856032,
+      "invalid": 1345521
+    },
+    "pubdate": {
+      "valid": 38201553,
+      "invalid": 0
+    },
+    "publication_types": {
+      "valid": 38201533,
+      "invalid": 20
+    },
+    "references": {
+      "valid": 11151454,
+      "invalid": 27050099
+    },
+    "title": {
+      "valid": 38164330,
+      "invalid": 37223
+    }
+  }
+}
