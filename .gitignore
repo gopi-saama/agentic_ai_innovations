@@ -8,3 +8,4 @@ dgraph_output/
 intermediate_parsed/
 nano-graphrag/
 processing_logs/
+**/.csv/*
