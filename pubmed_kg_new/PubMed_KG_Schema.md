@@ -10,9 +10,10 @@ Paper Node : This node represents a single publication. The pmid is the unique i
 
 - title: String
 
+- title_embeddings: Vector Index (New property to be created in the existing paper node)
 - abstract: String
 
-- abstract_embeddings: Vector Index
+- abstract_embeddings: Vector Index (New property to be created in the existing paper node)
 
 - pubdate: Date
 

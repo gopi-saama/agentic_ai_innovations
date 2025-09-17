@@ -1,11 +1,11 @@
 {
   "_comment": "Configuration for pubmed_processor_single_file.py",
   "neo4j": {
-    "uri": "bolt://localhost:7687",
+    "uri": "neo4j://127.0.0.1:7687",
     "username": "neo4j",
-    "password": "",
+    "password": "12345678",
     "comment": "For security, set your Neo4j password as an environment variable: export NEO4J_PASSWORD='your_password'",
-    "database": "pubmedkg",
+    "database": "388f7f3e-2025-09-10t07-45-38-388f7f3e",
     "_required_for_single_file": "All neo4j settings are required for database connection"
   },
   "embedding": {

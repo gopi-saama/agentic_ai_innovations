@@ -18,12 +18,29 @@ import pandas as pd
 import numpy as np
 from typing import Dict, List, Optional, Tuple
 import logging
+import json
 from dataclasses import dataclass
 from datetime import datetime
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
+
+def load_config(config_path="config.json"):
+    """Loads the configuration from a JSON file."""
+    try:
+        with open(config_path, 'r') as f:
+            config = json.load(f)
+            # Fallback to default database name if not in config
+            if 'database' not in config.get('neo4j', {}):
+                config['neo4j']['database'] = 'pubmedkg'
+            return config
+    except FileNotFoundError:
+        logger.error(f"Configuration file not found at {config_path}")
+        return None
+    except json.JSONDecodeError:
+        logger.error(f"Error decoding JSON from {config_path}")
+        return None
 
 @dataclass
 class AuthorMetrics:
@@ -45,27 +62,28 @@ class AuthorMetrics:
 class KOLDetector:
     """Main class for KOL detection using PubMed Knowledge Graph"""
     
-    def __init__(self, uri: str, user: str, password: str, database: str = "pubmedkg"):
+    def __init__(self, config_path: str = "config.json"):
         """
-        Initialize connection to Neo4j database
-        
+        Initialize connection to Neo4j database using a configuration file.
+
         Args:
-            uri: Neo4j database URI
-            user: Username
-            password: Password
-            database: Neo4j database name (default: "neo4j")
+            config_path: Path to the JSON configuration file.
         """
-        """
-        Initialize connection to Neo4j database
-        
-        Args:
-            uri: Neo4j database URI
-            user: Username
-            password: Password
-        """
+        config = load_config(config_path)
+        if not config or 'neo4j' not in config:
+            raise ValueError("Failed to load or parse Neo4j configuration.")
+
+        db_config = config['neo4j']
+        uri = db_config.get('uri')
+        user = db_config.get('username')
+        password = db_config.get('password')
+        self.database = db_config.get('database', 'pubmedkg')
+
+        if not all([uri, user, password]):
+            raise ValueError("Missing required Neo4j config: uri, username, or password")
+
         self.driver = GraphDatabase.driver(uri, auth=(user, password))
-        self.database = database
-        logger.info(f"Connected to Neo4j database '{database}' at {uri}")
+        logger.info(f"Connected to Neo4j database '{self.database}' at {uri}")
     
     def close(self):
         """Close database connection"""
@@ -929,11 +947,7 @@ def example_usage():
     """Example of how to use the KOLDetector class"""
     
     # Initialize detector
-    detector = KOLDetector(
-        uri="neo4j://127.0.0.1:7687",
-        user="neo4j", 
-        password="12345678"
-    )
+    detector = KOLDetector(config_path="config.json")
     
     try:
         # # Test database connectivity first
@@ -945,7 +959,7 @@ def example_usage():
         #     print("⚠️  Database appears to be empty or connection failed")
         #     return
         
-        author_name = "Benoit You"
+        author_name = "Gaurav Gupta"
         ta_keywords =  [] #["Neoplasm", "Cancer", "Oncology"]
         
         # Test all queries
@@ -1013,11 +1027,7 @@ def example_usage():
 
 def run_batch_test(author_names: List[str]):
     """Run batch testing on multiple authors"""
-    detector = KOLDetector(
-        uri="bolt://localhost:7687",
-        user="neo4j", 
-        password="12345678"
-    )
+    detector = KOLDetector(config_path="config.json")
     
     try:
         results = []

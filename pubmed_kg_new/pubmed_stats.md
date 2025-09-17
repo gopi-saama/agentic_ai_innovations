@@ -56,7 +56,7 @@ Output -> author's total publication, publication as primary and secondary autho
 ENDGOAL -> this is the trial, this is the person and is he the competent person to write this trial?
 how many publication as primary and secondary author? How many citations and how many he has collaborations he has done?
 
-We have now PubMed KG. which has 70,777,545 nodes and 1,135,032,091 edges. We is the schema of it, we don't have the abstract_embeddings in place in the Paper node. But we will have it in the future. 
+We have now PubMed KG. which has 70,777,545 nodes and 1,135,032,091 edges. 
 
 Here are some steps I'm thinking how we can do it, First for sample we take one oncology study paper from CT.gov and get the author name from it. Then we will find the author publication in pubmed KG we have. Next steps is to comeup with a query to find the author publication as primary and secondary author, citations, collaborations using the given schema. And maybe how to find the similar author for the same TA and country. In general how we can frame the solution to the problem maybe?
 

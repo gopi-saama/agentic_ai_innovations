@@ -1,0 +1,8 @@
+2025-08-31 01:56:27,236 - INFO - Successfully initialized SentenceEmbedder
+2025-08-31 01:56:27,237 - INFO - Processing file: /Users/gopinath.balu/Workspace/agentic_ai_innovations/test_dir/pubmed25n0001.xml.gz
+2025-08-31 01:56:33,905 - INFO - Completed processing /Users/gopinath.balu/Workspace/agentic_ai_innovations/test_dir/pubmed25n0001.xml.gz, processed 0 articles, embedded 0 abstracts
+2025-08-31 01:56:34,164 - INFO - Processing complete!
+2025-08-31 02:08:07,840 - INFO - Successfully initialized SentenceEmbedder
+2025-08-31 02:08:07,841 - INFO - Processing file: /Users/gopinath.balu/Workspace/agentic_ai_innovations/test_dir/pubmed25n0001.xml.gz
+2025-08-31 02:08:07,844 - INFO - Completed processing /Users/gopinath.balu/Workspace/agentic_ai_innovations/test_dir/pubmed25n0001.xml.gz, processed 0 articles, embedded 0 abstracts
+2025-08-31 02:08:07,844 - INFO - Processing complete!

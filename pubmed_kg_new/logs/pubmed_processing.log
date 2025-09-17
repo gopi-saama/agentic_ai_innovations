@@ -3887,3 +3887,302 @@
 2025-09-04 11:03:10,193 - pubmed_pipeline - INFO - run_parsing_pipeline_single_file_mode:119 - Processing file 589/1274: pubmed25n0589.xml.gz
 2025-09-04 11:03:10,193 - pubmed_pipeline - INFO - process_single_xml_file:190 - Processing file pubmed25n0589.xml.gz
 2025-09-04 11:03:15,794 - pubmed_pipeline - INFO - process_single_xml_file:203 - Processing 30000 articles from pubmed25n0589.xml.gz
+2025-09-09 15:06:40,981 - pubmed_pipeline - INFO - run_embedding_pipeline:299 - Starting PubMed embedding generation pipeline
+2025-09-09 15:06:40,982 - pubmed_pipeline - INFO - run_embedding_pipeline:300 - Configuration loaded from: config.json
+2025-09-09 15:06:40,982 - pubmed_pipeline - INFO - run_embedding_pipeline:301 - Using tracker file: embedding_tracker.json
+2025-09-09 15:06:42,050 - pubmed_pipeline - INFO - run_embedding_pipeline:311 - Starting embedding generation phase
+2025-09-09 15:06:59,144 - pubmed_pipeline - INFO - run_embedding_pipeline:322 - Current tracker status: {'total_tracked': 0, 'title_processed': 0, 'abstract_processed': 0, 'fully_processed': 0}
+2025-09-09 15:06:59,144 - pubmed_pipeline - INFO - generate_embeddings_for_papers:118 - Starting embedding generation for papers with titles and abstracts
+2025-09-09 15:07:02,581 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 15:07:02,685 - pubmed_pipeline - ERROR - generate_embeddings_for_papers:275 - Error in embedding generation process: 'ProcessingStats' object has no attribute 'increment_embeddings_generated'
+2025-09-09 15:07:02,685 - pubmed_pipeline - INFO - run_embedding_pipeline:329 - Embedding generation phase completed
+2025-09-09 15:07:02,685 - pubmed_pipeline - INFO - log_summary:56 - Processing Summary:
+2025-09-09 15:07:02,685 - pubmed_pipeline - INFO - log_summary:57 - Files processed: 0
+2025-09-09 15:07:02,685 - pubmed_pipeline - INFO - log_summary:58 - Papers processed: 0
+2025-09-09 15:07:02,685 - pubmed_pipeline - INFO - log_summary:59 - Papers failed: 0
+2025-09-09 15:07:02,685 - pubmed_pipeline - INFO - log_summary:60 - Neo4j inserts: 0
+2025-09-09 15:07:02,686 - pubmed_pipeline - INFO - log_summary:61 - Neo4j failures: 0
+2025-09-09 15:07:02,686 - pubmed_pipeline - INFO - log_summary:62 - Embeddings generated: 0
+2025-09-09 15:07:02,686 - pubmed_pipeline - INFO - log_summary:63 - Embeddings failed: 0
+2025-09-09 15:07:02,686 - pubmed_pipeline - INFO - run_embedding_pipeline:344 - Pipeline finished
+2025-09-09 15:08:58,753 - pubmed_pipeline - INFO - run_embedding_pipeline:299 - Starting PubMed embedding generation pipeline
+2025-09-09 15:08:58,753 - pubmed_pipeline - INFO - run_embedding_pipeline:300 - Configuration loaded from: config.json
+2025-09-09 15:08:58,753 - pubmed_pipeline - INFO - run_embedding_pipeline:301 - Using tracker file: embedding_tracker.json
+2025-09-09 15:08:59,670 - pubmed_pipeline - INFO - run_embedding_pipeline:311 - Starting embedding generation phase
+2025-09-09 15:09:03,419 - pubmed_pipeline - INFO - _load_tracker:41 - Loaded tracker file with 0 papers
+2025-09-09 15:09:03,419 - pubmed_pipeline - INFO - run_embedding_pipeline:322 - Current tracker status: {'total_tracked': 0, 'title_processed': 0, 'abstract_processed': 0, 'fully_processed': 0}
+2025-09-09 15:09:03,419 - pubmed_pipeline - INFO - generate_embeddings_for_papers:118 - Starting embedding generation for papers with titles and abstracts
+2025-09-09 15:09:06,787 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 15:16:29,366 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 15:16:29,368 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 1000 papers so far. Generated 1000 title embeddings, 929 abstract embeddings, 0 failures.
+2025-09-09 15:16:32,003 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 15:23:15,262 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 15:23:15,264 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 2000 papers so far. Generated 2000 title embeddings, 1860 abstract embeddings, 0 failures.
+2025-09-09 15:23:21,279 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 15:29:56,377 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 15:29:56,380 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 3000 papers so far. Generated 3000 title embeddings, 2808 abstract embeddings, 0 failures.
+2025-09-09 15:30:03,040 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 15:36:38,890 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 15:36:38,893 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 4000 papers so far. Generated 4000 title embeddings, 3742 abstract embeddings, 0 failures.
+2025-09-09 15:36:44,594 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 15:43:21,027 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 15:43:21,064 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 5000, 'title_processed': 5000, 'abstract_processed': 4699, 'fully_processed': 4699}
+2025-09-09 15:43:21,064 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 5000 papers so far. Generated 5000 title embeddings, 4699 abstract embeddings, 0 failures.
+2025-09-09 15:43:24,328 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 15:50:23,536 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 15:50:23,537 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 6000 papers so far. Generated 6000 title embeddings, 5669 abstract embeddings, 0 failures.
+2025-09-09 15:50:29,825 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 15:57:48,708 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 15:57:48,711 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 7000 papers so far. Generated 7000 title embeddings, 6639 abstract embeddings, 0 failures.
+2025-09-09 15:57:52,516 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 16:05:18,565 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 16:05:18,568 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 8000 papers so far. Generated 8000 title embeddings, 7613 abstract embeddings, 0 failures.
+2025-09-09 16:05:22,352 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 16:12:46,859 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 16:12:46,862 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 9000 papers so far. Generated 9000 title embeddings, 8580 abstract embeddings, 0 failures.
+2025-09-09 16:12:51,801 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 16:20:07,229 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 16:20:07,287 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 10000, 'title_processed': 10000, 'abstract_processed': 9555, 'fully_processed': 9555}
+2025-09-09 16:20:07,287 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 10000 papers so far. Generated 10000 title embeddings, 9555 abstract embeddings, 0 failures.
+2025-09-09 16:20:13,637 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 16:23:24,744 - pubmed_pipeline - ERROR - generate_embeddings_for_papers:235 - Failed to update batch: Unable to retrieve routing information
+2025-09-09 16:23:24,746 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 11000 papers so far. Generated 11000 title embeddings, 10526 abstract embeddings, 1000 failures.
+2025-09-09 16:23:54,752 - pubmed_pipeline - ERROR - generate_embeddings_for_papers:275 - Error in embedding generation process: Unable to retrieve routing information
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - run_embedding_pipeline:329 - Embedding generation phase completed
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - log_summary:56 - Processing Summary:
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - log_summary:57 - Files processed: 0
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - log_summary:58 - Papers processed: 0
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - log_summary:59 - Papers failed: 0
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - log_summary:60 - Neo4j inserts: 0
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - log_summary:61 - Neo4j failures: 0
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - log_summary:62 - Embeddings generated: 21526
+2025-09-09 16:23:54,805 - pubmed_pipeline - INFO - log_summary:63 - Embeddings failed: 1000
+2025-09-09 16:23:54,806 - pubmed_pipeline - INFO - run_embedding_pipeline:344 - Pipeline finished
+2025-09-09 17:08:49,512 - pubmed_pipeline - INFO - run_embedding_pipeline:299 - Starting PubMed embedding generation pipeline
+2025-09-09 17:08:49,512 - pubmed_pipeline - INFO - run_embedding_pipeline:300 - Configuration loaded from: config.json
+2025-09-09 17:08:49,512 - pubmed_pipeline - INFO - run_embedding_pipeline:301 - Using tracker file: embedding_tracker.json
+2025-09-09 17:08:51,184 - pubmed_pipeline - INFO - run_embedding_pipeline:311 - Starting embedding generation phase
+2025-09-09 17:08:55,002 - pubmed_pipeline - INFO - _load_tracker:41 - Loaded tracker file with 10000 papers
+2025-09-09 17:08:55,004 - pubmed_pipeline - INFO - run_embedding_pipeline:322 - Current tracker status: {'total_tracked': 10000, 'title_processed': 10000, 'abstract_processed': 9555, 'fully_processed': 9555}
+2025-09-09 17:08:55,004 - pubmed_pipeline - INFO - generate_embeddings_for_papers:118 - Starting embedding generation for papers with titles and abstracts
+2025-09-09 17:09:03,531 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 17:16:20,752 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 17:16:20,755 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 1000 papers so far. Generated 1000 title embeddings, 971 abstract embeddings, 0 failures.
+2025-09-09 17:16:27,031 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 17:24:37,854 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 17:24:37,856 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 2000 papers so far. Generated 2000 title embeddings, 1949 abstract embeddings, 0 failures.
+2025-09-09 17:24:44,828 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 17:32:44,857 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 17:32:44,860 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 3000 papers so far. Generated 3000 title embeddings, 2926 abstract embeddings, 0 failures.
+2025-09-09 17:32:51,107 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 17:39:25,132 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 17:39:25,135 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 4000 papers so far. Generated 4000 title embeddings, 3899 abstract embeddings, 0 failures.
+2025-09-09 17:39:32,175 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 17:46:12,466 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 17:46:12,535 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 15000, 'title_processed': 15000, 'abstract_processed': 14430, 'fully_processed': 14430}
+2025-09-09 17:46:12,535 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 5000 papers so far. Generated 5000 title embeddings, 4875 abstract embeddings, 0 failures.
+2025-09-09 17:46:17,365 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 17:52:53,393 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 17:52:53,396 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 6000 papers so far. Generated 6000 title embeddings, 5855 abstract embeddings, 0 failures.
+2025-09-09 17:52:59,611 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 17:59:23,700 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 17:59:23,703 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 7000 papers so far. Generated 7000 title embeddings, 6829 abstract embeddings, 0 failures.
+2025-09-09 17:59:31,084 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 18:06:04,880 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 18:06:04,882 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 8000 papers so far. Generated 8000 title embeddings, 7812 abstract embeddings, 0 failures.
+2025-09-09 18:06:11,322 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 18:12:46,066 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 18:12:46,068 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 9000 papers so far. Generated 9000 title embeddings, 8796 abstract embeddings, 0 failures.
+2025-09-09 18:12:50,634 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 18:19:22,151 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 18:19:22,233 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 20000, 'title_processed': 20000, 'abstract_processed': 19328, 'fully_processed': 19328}
+2025-09-09 18:19:22,233 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 10000 papers so far. Generated 10000 title embeddings, 9773 abstract embeddings, 0 failures.
+2025-09-09 18:19:30,221 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 18:27:15,241 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 18:27:15,244 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 11000 papers so far. Generated 11000 title embeddings, 10746 abstract embeddings, 0 failures.
+2025-09-09 18:27:23,437 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 18:33:52,840 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 18:33:52,841 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 12000 papers so far. Generated 12000 title embeddings, 11718 abstract embeddings, 0 failures.
+2025-09-09 18:34:01,483 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 18:40:29,896 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 18:40:29,897 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 13000 papers so far. Generated 13000 title embeddings, 12695 abstract embeddings, 0 failures.
+2025-09-09 18:40:36,137 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 18:47:10,989 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 18:47:10,991 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 14000 papers so far. Generated 14000 title embeddings, 13669 abstract embeddings, 0 failures.
+2025-09-09 18:47:16,065 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 18:53:48,289 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 18:53:48,362 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 25000, 'title_processed': 25000, 'abstract_processed': 24190, 'fully_processed': 24190}
+2025-09-09 18:53:48,362 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 15000 papers so far. Generated 15000 title embeddings, 14635 abstract embeddings, 0 failures.
+2025-09-09 18:53:53,190 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 19:00:30,677 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 19:00:30,680 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 16000 papers so far. Generated 16000 title embeddings, 15606 abstract embeddings, 0 failures.
+2025-09-09 19:00:37,157 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 19:02:56,256 - pubmed_pipeline - INFO - run_embedding_pipeline:333 - Processing interrupted by user
+2025-09-09 19:02:56,257 - pubmed_pipeline - INFO - log_summary:56 - Processing Summary:
+2025-09-09 19:02:56,257 - pubmed_pipeline - INFO - log_summary:57 - Files processed: 0
+2025-09-09 19:02:56,257 - pubmed_pipeline - INFO - log_summary:58 - Papers processed: 0
+2025-09-09 19:02:56,257 - pubmed_pipeline - INFO - log_summary:59 - Papers failed: 0
+2025-09-09 19:02:56,257 - pubmed_pipeline - INFO - log_summary:60 - Neo4j inserts: 0
+2025-09-09 19:02:56,257 - pubmed_pipeline - INFO - log_summary:61 - Neo4j failures: 0
+2025-09-09 19:02:56,257 - pubmed_pipeline - INFO - log_summary:62 - Embeddings generated: 33430
+2025-09-09 19:02:56,257 - pubmed_pipeline - INFO - log_summary:63 - Embeddings failed: 0
+2025-09-09 19:02:56,266 - pubmed_pipeline - INFO - run_embedding_pipeline:344 - Pipeline finished
+2025-09-09 20:40:29,865 - pubmed_pipeline - INFO - run_embedding_pipeline:299 - Starting PubMed embedding generation pipeline
+2025-09-09 20:40:29,865 - pubmed_pipeline - INFO - run_embedding_pipeline:300 - Configuration loaded from: config.json
+2025-09-09 20:40:29,865 - pubmed_pipeline - INFO - run_embedding_pipeline:301 - Using tracker file: embedding_tracker.json
+2025-09-09 20:40:30,690 - pubmed_pipeline - INFO - run_embedding_pipeline:311 - Starting embedding generation phase
+2025-09-09 20:40:33,711 - pubmed_pipeline - INFO - _load_tracker:41 - Loaded tracker file with 25000 papers
+2025-09-09 20:40:33,715 - pubmed_pipeline - INFO - run_embedding_pipeline:322 - Current tracker status: {'total_tracked': 25000, 'title_processed': 25000, 'abstract_processed': 24190, 'fully_processed': 24190}
+2025-09-09 20:40:33,715 - pubmed_pipeline - INFO - generate_embeddings_for_papers:118 - Starting embedding generation for papers with titles and abstracts
+2025-09-09 20:40:37,540 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 20:46:03,472 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 20:46:03,475 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 1000 papers so far. Generated 1000 title embeddings, 974 abstract embeddings, 0 failures.
+2025-09-09 20:46:08,427 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 20:51:32,841 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 20:51:32,843 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 2000 papers so far. Generated 2000 title embeddings, 1950 abstract embeddings, 0 failures.
+2025-09-09 20:51:38,791 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 20:57:05,332 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 20:57:05,335 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 3000 papers so far. Generated 3000 title embeddings, 2923 abstract embeddings, 0 failures.
+2025-09-09 20:57:10,209 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:02:34,862 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:02:34,865 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 4000 papers so far. Generated 4000 title embeddings, 3899 abstract embeddings, 0 failures.
+2025-09-09 21:02:39,975 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:08:05,078 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:08:05,185 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 30000, 'title_processed': 30000, 'abstract_processed': 29057, 'fully_processed': 29057}
+2025-09-09 21:08:05,185 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 5000 papers so far. Generated 5000 title embeddings, 4867 abstract embeddings, 0 failures.
+2025-09-09 21:08:09,977 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:13:40,056 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:13:40,058 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 6000 papers so far. Generated 6000 title embeddings, 5839 abstract embeddings, 0 failures.
+2025-09-09 21:13:46,202 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:19:14,571 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:19:14,574 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 7000 papers so far. Generated 7000 title embeddings, 6810 abstract embeddings, 0 failures.
+2025-09-09 21:19:20,061 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:24:44,611 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:24:44,613 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 8000 papers so far. Generated 8000 title embeddings, 7784 abstract embeddings, 0 failures.
+2025-09-09 21:24:49,767 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:30:20,527 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:30:20,528 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 9000 papers so far. Generated 9000 title embeddings, 8761 abstract embeddings, 0 failures.
+2025-09-09 21:30:25,431 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:36:08,178 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:36:08,294 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 35000, 'title_processed': 35000, 'abstract_processed': 33925, 'fully_processed': 33925}
+2025-09-09 21:36:08,294 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 10000 papers so far. Generated 10000 title embeddings, 9735 abstract embeddings, 0 failures.
+2025-09-09 21:36:13,353 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:41:49,960 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:41:49,963 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 11000 papers so far. Generated 11000 title embeddings, 10708 abstract embeddings, 0 failures.
+2025-09-09 21:41:53,325 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:47:20,882 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:47:20,885 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 12000 papers so far. Generated 12000 title embeddings, 11682 abstract embeddings, 0 failures.
+2025-09-09 21:47:25,976 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:52:57,638 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:52:57,641 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 13000 papers so far. Generated 13000 title embeddings, 12650 abstract embeddings, 0 failures.
+2025-09-09 21:53:03,072 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 21:58:30,831 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 21:58:30,834 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 14000 papers so far. Generated 14000 title embeddings, 13624 abstract embeddings, 0 failures.
+2025-09-09 21:58:36,128 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:04:02,128 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:04:02,257 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 40000, 'title_processed': 40000, 'abstract_processed': 38788, 'fully_processed': 38788}
+2025-09-09 22:04:02,257 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 15000 papers so far. Generated 15000 title embeddings, 14598 abstract embeddings, 0 failures.
+2025-09-09 22:04:07,627 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:09:35,549 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:09:35,551 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 16000 papers so far. Generated 16000 title embeddings, 15546 abstract embeddings, 0 failures.
+2025-09-09 22:09:41,760 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:15:13,682 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:15:13,685 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 17000 papers so far. Generated 17000 title embeddings, 16509 abstract embeddings, 0 failures.
+2025-09-09 22:15:19,265 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:20:49,508 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:20:49,510 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 18000 papers so far. Generated 18000 title embeddings, 17482 abstract embeddings, 0 failures.
+2025-09-09 22:20:54,955 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:26:29,102 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:26:29,105 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 19000 papers so far. Generated 19000 title embeddings, 18460 abstract embeddings, 0 failures.
+2025-09-09 22:26:34,106 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:32:05,364 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:32:05,506 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 45000, 'title_processed': 45000, 'abstract_processed': 43619, 'fully_processed': 43619}
+2025-09-09 22:32:05,506 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 20000 papers so far. Generated 20000 title embeddings, 19429 abstract embeddings, 0 failures.
+2025-09-09 22:32:11,086 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:37:40,727 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:37:40,728 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 21000 papers so far. Generated 21000 title embeddings, 20399 abstract embeddings, 0 failures.
+2025-09-09 22:37:46,405 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:43:14,196 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:43:14,199 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 22000 papers so far. Generated 22000 title embeddings, 21369 abstract embeddings, 0 failures.
+2025-09-09 22:43:18,009 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:48:50,581 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:48:50,583 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 23000 papers so far. Generated 23000 title embeddings, 22346 abstract embeddings, 0 failures.
+2025-09-09 22:48:56,376 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 22:54:23,665 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 22:54:23,667 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 24000 papers so far. Generated 24000 title embeddings, 23318 abstract embeddings, 0 failures.
+2025-09-09 22:54:30,033 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:00:04,308 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:00:04,434 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 50000, 'title_processed': 50000, 'abstract_processed': 48486, 'fully_processed': 48486}
+2025-09-09 23:00:04,434 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 25000 papers so far. Generated 25000 title embeddings, 24296 abstract embeddings, 0 failures.
+2025-09-09 23:00:09,079 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:05:39,784 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:05:39,786 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 26000 papers so far. Generated 26000 title embeddings, 25270 abstract embeddings, 0 failures.
+2025-09-09 23:05:44,103 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:11:16,900 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:11:16,903 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 27000 papers so far. Generated 27000 title embeddings, 26252 abstract embeddings, 0 failures.
+2025-09-09 23:11:21,154 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:16:48,473 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:16:48,475 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 28000 papers so far. Generated 28000 title embeddings, 27220 abstract embeddings, 0 failures.
+2025-09-09 23:16:54,351 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:22:30,049 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:22:30,052 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 29000 papers so far. Generated 29000 title embeddings, 28202 abstract embeddings, 0 failures.
+2025-09-09 23:22:35,900 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:28:11,358 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:28:11,524 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 55000, 'title_processed': 55000, 'abstract_processed': 53372, 'fully_processed': 53372}
+2025-09-09 23:28:11,524 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 30000 papers so far. Generated 30000 title embeddings, 29182 abstract embeddings, 0 failures.
+2025-09-09 23:28:17,391 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:33:48,563 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:33:48,566 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 31000 papers so far. Generated 31000 title embeddings, 30154 abstract embeddings, 0 failures.
+2025-09-09 23:33:54,724 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:39:37,970 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:39:37,973 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 32000 papers so far. Generated 32000 title embeddings, 31134 abstract embeddings, 0 failures.
+2025-09-09 23:39:42,930 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:45:25,053 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:45:25,055 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 33000 papers so far. Generated 33000 title embeddings, 32117 abstract embeddings, 0 failures.
+2025-09-09 23:45:29,548 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:51:05,803 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:51:05,804 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 34000 papers so far. Generated 34000 title embeddings, 33095 abstract embeddings, 0 failures.
+2025-09-09 23:51:12,068 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-09 23:56:47,168 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-09 23:56:47,348 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 60000, 'title_processed': 60000, 'abstract_processed': 58259, 'fully_processed': 58259}
+2025-09-09 23:56:47,349 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 35000 papers so far. Generated 35000 title embeddings, 34069 abstract embeddings, 0 failures.
+2025-09-09 23:56:52,341 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-10 00:02:22,267 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-10 00:02:22,269 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 36000 papers so far. Generated 36000 title embeddings, 35047 abstract embeddings, 0 failures.
+2025-09-10 00:02:26,521 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-10 00:08:00,321 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-10 00:08:00,323 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 37000 papers so far. Generated 37000 title embeddings, 36025 abstract embeddings, 0 failures.
+2025-09-10 00:08:04,836 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-10 00:13:46,423 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-10 00:13:46,425 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 38000 papers so far. Generated 38000 title embeddings, 37010 abstract embeddings, 0 failures.
+2025-09-10 00:13:50,841 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-10 00:19:31,411 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-10 00:19:31,413 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 39000 papers so far. Generated 39000 title embeddings, 37991 abstract embeddings, 0 failures.
+2025-09-10 00:19:35,837 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-10 00:25:11,753 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-10 00:25:11,941 - pubmed_pipeline - INFO - generate_embeddings_for_papers:255 - Tracker status: {'total_tracked': 65000, 'title_processed': 65000, 'abstract_processed': 63160, 'fully_processed': 63160}
+2025-09-10 00:25:11,942 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 40000 papers so far. Generated 40000 title embeddings, 38970 abstract embeddings, 0 failures.
+2025-09-10 00:25:16,381 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-10 00:30:52,537 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-10 00:30:52,540 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 41000 papers so far. Generated 41000 title embeddings, 39944 abstract embeddings, 0 failures.
+2025-09-10 00:30:57,082 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-10 00:36:40,506 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-10 00:36:40,509 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 42000 papers so far. Generated 42000 title embeddings, 40928 abstract embeddings, 0 failures.
+2025-09-10 00:36:45,105 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 1000 papers for embedding generation
+2025-09-10 00:42:30,545 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 1000 papers
+2025-09-10 00:42:30,548 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 43000 papers so far. Generated 43000 title embeddings, 41908 abstract embeddings, 0 failures.
+2025-09-10 00:42:35,146 - pubmed_pipeline - INFO - generate_embeddings_for_papers:168 - Processing batch of 807 papers for embedding generation
+2025-09-10 00:47:08,822 - pubmed_pipeline - INFO - generate_embeddings_for_papers:233 - Successfully updated batch of 807 papers
+2025-09-10 00:47:08,825 - pubmed_pipeline - INFO - generate_embeddings_for_papers:257 - Processed 43807 papers so far. Generated 43806 title embeddings, 42670 abstract embeddings, 0 failures.
+2025-09-10 00:47:13,657 - pubmed_pipeline - INFO - generate_embeddings_for_papers:165 - No more papers found needing embeddings
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - generate_embeddings_for_papers:268 - Embedding generation completed. Total processed: 43807, Total title embeddings: 43806, Total abstract embeddings: 42670, Total failures: 0
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - run_embedding_pipeline:329 - Embedding generation phase completed
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - log_summary:56 - Processing Summary:
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - log_summary:57 - Files processed: 0
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - log_summary:58 - Papers processed: 0
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - log_summary:59 - Papers failed: 0
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - log_summary:60 - Neo4j inserts: 0
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - log_summary:61 - Neo4j failures: 0
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - log_summary:62 - Embeddings generated: 86476
+2025-09-10 00:47:13,834 - pubmed_pipeline - INFO - log_summary:63 - Embeddings failed: 0
+2025-09-10 00:47:13,835 - pubmed_pipeline - INFO - run_embedding_pipeline:344 - Pipeline finished
