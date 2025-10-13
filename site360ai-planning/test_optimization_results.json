@@ -1,0 +1,24 @@
+{
+  "optimization_date": "2025-10-07T19:15:09.995535",
+  "strategies": [
+    {
+      "strategy_name": "Speed-Optimized",
+      "best_weights": {
+        "timeline": 2.1854305348131313,
+        "cost": 4.7782143788446225,
+        "quality": 3.793972738151323,
+        "diversity": 3.1939631788866647
+      },
+      "best_metric_value": 665.9213483146067,
+      "improvement_percentage": 0.0,
+      "baseline_weights": {
+        "timeline": 3.0,
+        "cost": 1.0,
+        "quality": 1.0,
+        "diversity": 1.0
+      },
+      "baseline_metric_value": 665.9213483146067,
+      "n_trials": 5
+    }
+  ]
+}

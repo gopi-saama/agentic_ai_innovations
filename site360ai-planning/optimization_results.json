@@ -1,0 +1,138 @@
+{
+  "optimization_date": "2025-10-08T16:29:49.268912",
+  "strategies": [
+    {
+      "strategy_name": "Speed-Optimized",
+      "best_weights": {
+        "timeline": 4.2459918836018975,
+        "cost": 1.4555259980522428,
+        "quality": 1.318212352431953,
+        "diversity": 1.325320294340452
+      },
+      "best_metric_value": 13.731174972717353,
+      "improvement_percentage": 0.0,
+      "baseline_weights": {
+        "timeline": 3.0,
+        "cost": 1.0,
+        "quality": 1.0,
+        "diversity": 1.0
+      },
+      "baseline_metric_value": 13.731174972717353,
+      "n_trials": 30
+    },
+    {
+      "strategy_name": "Cost-Optimized",
+      "best_weights": {
+        "timeline": 1.2652264280165595,
+        "cost": 4.959972674169141,
+        "quality": 0.954758949942484,
+        "diversity": 3.8001374281743807
+      },
+      "best_metric_value": 25936.17021276596,
+      "improvement_percentage": 18.171205090038814,
+      "baseline_weights": {
+        "timeline": 1.0,
+        "cost": 3.0,
+        "quality": 1.0,
+        "diversity": 1.0
+      },
+      "baseline_metric_value": 31695.652173913044,
+      "n_trials": 30
+    },
+    {
+      "strategy_name": "Quality-Focused",
+      "best_weights": {
+        "timeline": 1.870761961280168,
+        "cost": 0.9395245130287274,
+        "quality": 3.579048619304706,
+        "diversity": 2.480686221828206
+      },
+      "best_metric_value": 13.85714285714286,
+      "improvement_percentage": 0.0,
+      "baseline_weights": {
+        "timeline": 1.0,
+        "cost": 1.0,
+        "quality": 3.0,
+        "diversity": 1.0
+      },
+      "baseline_metric_value": 13.85714285714286,
+      "n_trials": 30
+    },
+    {
+      "strategy_name": "Diversity-Maximized",
+      "best_weights": {
+        "timeline": 1.2020838819909643,
+        "cost": 1.201975341512912,
+        "quality": 0.7613762547568976,
+        "diversity": 4.3977926559872085
+      },
+      "best_metric_value": 0.28338902533225,
+      "improvement_percentage": 0.0,
+      "baseline_weights": {
+        "timeline": 1.0,
+        "cost": 1.0,
+        "quality": 1.0,
+        "diversity": 3.0
+      },
+      "baseline_metric_value": 0.28338902533225,
+      "n_trials": 30
+    },
+    {
+      "strategy_name": "Balanced",
+      "best_weights": {
+        "timeline": 4.819443012881651,
+        "cost": 2.047403948508567,
+        "quality": 2.1368696572723667,
+        "diversity": 0.5543477532600244
+      },
+      "best_metric_value": 0.7754169808804589,
+      "improvement_percentage": 26.891482829803863,
+      "baseline_weights": {
+        "timeline": 1.0,
+        "cost": 1.0,
+        "quality": 1.0,
+        "diversity": 1.0
+      },
+      "baseline_metric_value": 0.6110867046297385,
+      "n_trials": 30
+    },
+    {
+      "strategy_name": "Hybrid-Speed-Quality",
+      "best_weights": {
+        "timeline": 2.1854305348131313,
+        "cost": 4.7782143788446225,
+        "quality": 3.793972738151323,
+        "diversity": 3.1939631788866647
+      },
+      "best_metric_value": 0.2574714018776776,
+      "improvement_percentage": 0.0,
+      "baseline_weights": {
+        "timeline": 2.5,
+        "cost": 0.5,
+        "quality": 2.5,
+        "diversity": 1.0
+      },
+      "baseline_metric_value": 0.2574714018776776,
+      "n_trials": 30
+    },
+    {
+      "strategy_name": "Hybrid-Cost-Diversity",
+      "best_weights": {
+        "timeline": 1.2202423159619862,
+        "cost": 2.040397614002529,
+        "quality": 0.5349375508379447,
+        "diversity": 3.886296543946264
+      },
+      "best_metric_value": 0.4670655762198392,
+      "improvement_percentage": 0.0,
+      "baseline_weights": {
+        "timeline": 0.5,
+        "cost": 2.5,
+        "quality": 1.0,
+        "diversity": 2.5
+      },
+      "baseline_metric_value": 0.4670655762198392,
+      "n_trials": 30
+    }
+  ]
+}

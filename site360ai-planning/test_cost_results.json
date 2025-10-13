@@ -1,0 +1,24 @@
+{
+  "optimization_date": "2025-10-07T19:15:42.227544",
+  "strategies": [
+    {
+      "strategy_name": "Cost-Optimized",
+      "best_weights": {
+        "timeline": 2.1854305348131313,
+        "cost": 4.7782143788446225,
+        "quality": 3.793972738151323,
+        "diversity": 3.1939631788866647
+      },
+      "best_metric_value": 71000.0,
+      "improvement_percentage": NaN,
+      "baseline_weights": {
+        "timeline": 1.0,
+        "cost": 3.0,
+        "quality": 1.0,
+        "diversity": 1.0
+      },
+      "baseline_metric_value": Infinity,
+      "n_trials": 10
+    }
+  ]
+}
